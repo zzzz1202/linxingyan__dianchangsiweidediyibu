@@ -137,13 +137,13 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - |
-           李凤兰之所以成功，归根结底是她**爱学习+动脑子**！
+           李凤兰之所以成功，归根结底是她**掌握足够多的专业技能，并且有足够好的管理的思路！+**
     - 单选:
         选项:
-          - 怎样算爱动脑呢？
+          - 怎样做到的呢？
    
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/-Sf6r-e9VdVSFkbYkNKNc.webp.png
+        地址: https://static.cleword.cn/uploads/162cc699/GY9yuDHd8znep8jWz9RKs.webp.png
     - 发言:
         谁: 李泉老师
         说:
