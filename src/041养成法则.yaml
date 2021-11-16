@@ -39,7 +39,7 @@ $schema: Slideshow
 
 
           
-            不断夯实自己的专业能力，学会动脑解决复杂的系统性问题，你才能成为不可替代的金牌店长！
+            不断**夯实自己的专业能力**，学会**动脑解决复杂的系统性问题**，你才能成为不可替代的金牌店长！
 
 
 
@@ -52,7 +52,7 @@ $schema: Slideshow
         
       - 换行:  
       - 图片:
-          路径: https://static.cleword.cn/uploads/162cc699/UDFw5tGBCx7N3YDu098u5.webp.png
+          路径: https://static.cleword.cn/uploads/162cc699/zSLfdMS4sR9KzV92rxE6P.webp.png
           尺寸: 4 # 范围1~7
           对齐: 居中        
       
