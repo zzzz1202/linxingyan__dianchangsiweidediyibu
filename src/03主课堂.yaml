@@ -175,7 +175,10 @@ $schema: Dialog
     #4
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/BOu_gaeDoelm8F5IUhilD.webp.png
-    
+    - 发言:
+        谁: 林丽
+        说:
+          - 什么是复杂的系统性问题呀？
     - 发言:
         谁: 大乾
         说:      
