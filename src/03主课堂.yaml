@@ -374,6 +374,7 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - 正确的做法是：
+    #6
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/KHQMSPLRn9x7AZ0cHnZhq.webp.png
     - 单选:
@@ -401,6 +402,7 @@ $schema: Dialog
         谁: 李泉老师
         说:
           - 不用担心，这种只是极个别的情况。总之，当你清楚了目标，就明确了接下来的工作重点，你的工作才会更加顺畅哦~
+    #7
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/NIRihOb_iLokL2YexvRv_.webp.png
     
