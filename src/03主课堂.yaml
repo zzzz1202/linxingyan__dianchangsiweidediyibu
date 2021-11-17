@@ -47,7 +47,7 @@ $schema: Dialog
 
   
   内容:
-    # 引入：如果你什么都不懂，怎么挽救一家濒临关闭的门店，你能做到吗？不能，引出李凤兰的例子
+    
 
     - 发言:
         谁: 李泉老师
@@ -74,7 +74,7 @@ $schema: Dialog
     - 旁白: 点击西贝可查看该公司背景
     #1
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/gRomwds2uTpj29G7mlgBm.webp.png
+        地址: 
     - 发言:
         谁: 林丽
         说:
