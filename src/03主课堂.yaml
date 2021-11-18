@@ -74,8 +74,10 @@ $schema: Dialog
     - 旁白: 点击西贝可查看该公司背景
     #1
     - 图片:
-        地址: https://static.cleword.cn/uploads/162cc699/670AVs6FcINIKm2bJMpMj.webp.png
-        大小: 7
+        地址: https://static.cleword.cn/uploads/162cc699/VLMpXXVR79XSRxoSAUnQe.webp.jpg
+   
+       
+        
     - 发言:
         谁: 林丽
         说:
