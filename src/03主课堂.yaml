@@ -75,6 +75,7 @@ $schema: Dialog
     #1
     - 图片:
         地址: https://static.cleword.cn/uploads/162cc699/670AVs6FcINIKm2bJMpMj.webp.png
+        大小: 7
     - 发言:
         谁: 林丽
         说:
